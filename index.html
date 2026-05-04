@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prisma — Pages</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fafafa;
+    --fg: #18181b;
+    --muted: #6b7280;
+    --link: #4f46e5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0a0a0d;
+      --fg: #f4f4f5;
+      --muted: #9ca3af;
+      --link: #818cf8;
+    }
+  }
+  body {
+    margin: 0;
+    padding: 4rem 1.25rem;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+    line-height: 1.6;
+  }
+  main { max-width: 36rem; margin: 0 auto; }
+  h1 { font-size: 2rem; margin: 0 0 0.5rem; letter-spacing: -0.02em; }
+  p.subtitle { color: var(--muted); margin: 0 0 2.5rem; }
+  ul { list-style: none; padding: 0; margin: 0; }
+  li { margin: 0 0 0.75rem; }
+  a {
+    color: var(--link);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  a:hover { text-decoration: underline; }
+  footer {
+    margin-top: 4rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Prisma</h1>
+  <p class="subtitle">Information and support pages for the Prisma iOS app.</p>
+  <ul>
+    <li><a href="privacy.html">Privacy Policy</a></li>
+    <li><a href="support.html">Support &amp; FAQ</a></li>
+  </ul>
+  <footer>An independent puzzle app for iOS.</footer>
+</main>
+</body>
+</html>
